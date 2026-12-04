@@ -7337,6 +7337,29 @@
         "HasSkins": false
     },
     {
+        "itemid": -192352627,
+        "shortname": "door.double.hinged.metal.founders",
+        "Name": "Founders Sheet Metal Double Door",
+        "Description": "A double door for those who were there at the beginning.",
+        "Category": "Construction",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 100.0,
+            "repairable": false
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
+        "HasSkins": false
+    },
+    {
         "itemid": 1390353317,
         "shortname": "door.double.hinged.metal",
         "Name": "Sheet Metal Double Door",
@@ -7433,6 +7456,29 @@
         "shortname": "door.hinged.industrial.a",
         "Name": "Industrial Door",
         "Description": "A red industrial door with a window.",
+        "Category": "Construction",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 100.0,
+            "repairable": false
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
+        "HasSkins": false
+    },
+    {
+        "itemid": 814903778,
+        "shortname": "door.hinged.metal.founders",
+        "Name": "Founders Sheet Metal Door",
+        "Description": "A door for those who were there at the beginning.",
         "Category": "Construction",
         "maxDraggable": 0,
         "ItemType": "Generic",
@@ -15989,6 +16035,29 @@
         "shortname": "lock.code.a.pilot",
         "Name": "Flight Control Codelock",
         "Description": "An electronic lock made of airplane parts. Locked and unlocked with four-digit code.",
+        "Category": "Construction",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 10,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": false,
+            "max": 0.0,
+            "repairable": false
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
+        "HasSkins": false
+    },
+    {
+        "itemid": 890463581,
+        "shortname": "lock.code.cobalt",
+        "Name": "Cobalt Codelock",
+        "Description": "An old scrapped codelock, used to belong to the company Cobalt. Locked and unlocked with four-digit code.",
         "Category": "Construction",
         "maxDraggable": 0,
         "ItemType": "Generic",
@@ -26059,6 +26128,29 @@
         "HasSkins": false
     },
     {
+        "itemid": -73737680,
+        "shortname": "tattoochair",
+        "Name": "Tattoo Chair",
+        "Description": "A reclining chair for tattooing whoever sits in it.",
+        "Category": "Items",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 5,
+        "quickDespawn": false,
+        "rarity": "Common",
+        "condition": {
+            "enabled": false,
+            "max": 100.0,
+            "repairable": false
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
+        "HasSkins": false
+    },
+    {
         "itemid": 73681876,
         "shortname": "techparts",
         "Name": "Tech Trash",
@@ -27250,6 +27342,29 @@
         },
         "Parent": 0,
         "isWearable": false,
+        "isHoldable": false,
+        "isUsable": false,
+        "HasSkins": false
+    },
+    {
+        "itemid": 1561043322,
+        "shortname": "vest.metal.cobalt",
+        "Name": "Cobalt Metal Chest Plate",
+        "Description": "An old metal chest plate manufactured by Cobalt. Worn and reconfigured, it provides excellent protection.",
+        "Category": "Attire",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 360.0,
+            "repairable": true
+        },
+        "Parent": 0,
+        "isWearable": true,
         "isHoldable": false,
         "isUsable": false,
         "HasSkins": false
