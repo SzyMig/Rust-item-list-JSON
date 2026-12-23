@@ -3542,6 +3542,29 @@
         "HasSkins": true
     },
     {
+        "itemid": -319568761,
+        "shortname": "box.hazmat.large",
+        "Name": "Hazmat Large Wood Box",
+        "Description": "A padded airtight barrier for storing your valuable items. Stores up to 48 items.",
+        "Category": "Items",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 100.0,
+            "repairable": true
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
+        "HasSkins": false
+    },
+    {
         "itemid": 803222026,
         "shortname": "box.repair.bench",
         "Name": "Repair Bench",
@@ -12673,6 +12696,29 @@
         "HasSkins": false
     },
     {
+        "itemid": 890418251,
+        "shortname": "hat.nutcracker",
+        "Name": "Nutcracker Face Mask",
+        "Description": "A Nutcracker-themed Metal Face Mask. Its mouth moves when you talk through the mic.",
+        "Category": "Attire",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 320.0,
+            "repairable": true
+        },
+        "Parent": 0,
+        "isWearable": true,
+        "isHoldable": false,
+        "isUsable": false,
+        "HasSkins": false
+    },
+    {
         "itemid": 1315082560,
         "shortname": "hat.oxmask",
         "Name": "Ox Mask",
@@ -12857,6 +12903,29 @@
         "HasSkins": true
     },
     {
+        "itemid": 518921775,
+        "shortname": "hazmat.door.hinged.metal",
+        "Name": "Hazmat Sheet Metal Door",
+        "Description": "A hazmat medium strength door, vulnerable to explosives. A padded airtight barrier to keep radioactive grubs from getting in.",
+        "Category": "Construction",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 100.0,
+            "repairable": false
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
+        "HasSkins": false
+    },
+    {
         "itemid": -902423513,
         "shortname": "hazmat.krieg",
         "Name": "Krieg Hazmat",
@@ -12877,6 +12946,29 @@
         "isWearable": true,
         "isHoldable": false,
         "isUsable": false,
+        "HasSkins": false
+    },
+    {
+        "itemid": 474510804,
+        "shortname": "hazmat.pickaxe",
+        "Name": "Hazmat Pickaxe",
+        "Description": "A pickaxe made from a recycled hazmat suit, useful for gathering ore from rocks.",
+        "Category": "Tool",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 400.0,
+            "repairable": true
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
         "HasSkins": false
     },
     {
@@ -21068,6 +21160,52 @@
         "HasSkins": true
     },
     {
+        "itemid": -1732699683,
+        "shortname": "rock.sculptable.ice",
+        "Name": "Sculptable Ice Rock",
+        "Description": "An ice rock you can carve into whatever you like.",
+        "Category": "Tool",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 100.0,
+            "repairable": false
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
+        "HasSkins": false
+    },
+    {
+        "itemid": 740465448,
+        "shortname": "rock.sculptable",
+        "Name": "Sculptable Rock",
+        "Description": "A rock you can carve into whatever you like.",
+        "Category": "Tool",
+        "maxDraggable": 0,
+        "ItemType": "Generic",
+        "AmountType": "Count",
+        "stackable": 1,
+        "quickDespawn": false,
+        "rarity": "None",
+        "condition": {
+            "enabled": true,
+            "max": 100.0,
+            "repairable": false
+        },
+        "Parent": 0,
+        "isWearable": false,
+        "isHoldable": true,
+        "isUsable": true,
+        "HasSkins": false
+    },
+    {
         "itemid": -1315992997,
         "shortname": "rocket.launcher.dragon",
         "Name": "Dragon Rocket Launcher",
@@ -22198,7 +22336,7 @@
         "itemid": 504109620,
         "shortname": "sculpture.ice",
         "Name": "Ice Sculpture",
-        "Description": "A block of ice you can sculpt and light up with electric power.",
+        "Description": "A block of ice you can sculpt.",
         "Category": "Fun",
         "maxDraggable": 0,
         "ItemType": "Generic",
@@ -25354,7 +25492,7 @@
         "maxDraggable": 0,
         "ItemType": "Generic",
         "AmountType": "Count",
-        "stackable": 5,
+        "stackable": 6,
         "quickDespawn": false,
         "rarity": "None",
         "condition": {
